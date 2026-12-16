@@ -1,0 +1,16 @@
+{
+  "name": "yaml-env-renderer",
+  "version": "0.1.0",
+  "description": "Render YAML templates with environment variables and strict missing-key checks.",
+  "type": "module",
+  "bin": {
+    "yamlgen": "./src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/render.ts && node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "start": "node --experimental-strip-types src/cli.ts"
+  },
+  "author": "C. Mercer",
+  "license": "MIT"
+}
